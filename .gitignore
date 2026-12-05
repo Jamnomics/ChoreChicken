@@ -1,0 +1,16 @@
+# Saved game: player names, points and bids (the server recreates it)
+coop_state.json
+coop_state.json.tmp
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
